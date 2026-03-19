@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.vscode/
+.idea/
+structure.txt
+treegen.py
